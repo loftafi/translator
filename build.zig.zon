@@ -1,12 +1,12 @@
 .{
     .name = .translator,
-    .version = "0.8.0",
+    .version = "0.8.1",
     .fingerprint = 0x58cde3ebc6d9f171, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{
         .praxis = .{
-            .url = "git+https://github.com/loftafi/praxis?ref=0.23.0#46a5432233ea0e520d142e1efd15381e48c67f2e",
-            .hash = "praxis-0.23.0-FPf2Nf1xCAAzqyAGCrfEF4bNc9jvMaq4zaRlzeFkW305",
+            .url = "git+https://github.com/loftafi/praxis?ref=0.23.1#af6fd96db600f51bdbf552e9ecc5251271d44693",
+            .hash = "praxis-0.23.1-FPf2Ndt0CADj4DnjGwDnK9I85J97fXwfcmR0ul6w3RQN",
         },
     },
     .paths = .{
